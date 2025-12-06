@@ -1,0 +1,136 @@
+###############################################
+## GLOBAL SETTINGS
+###############################################
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+**/logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+###############################################
+## BACKEND (.NET / C#)
+###############################################
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Mono / VS
+*.userprefs
+mono_crash.*
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]*/
+bld/
+[Oo]bj/
+[Oo]ut/
+[Ll]og/
+
+# Visual Studio
+.vs/
+
+# VS Code settings (optional)
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# ASP.NET
+wwwroot/
+artifacts/
+
+# NuGet
+*.nupkg
+*.snupkg
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+*.nuget.props
+*.nuget.targets
+
+# Dotnet build files
+*.dll
+*.pdb
+*.exe
+*.cache
+*.db
+*.mdb
+
+# Azure
+*.publishsettings
+PublishScripts/
+
+###############################################
+## FRONTEND (React + Node)
+###############################################
+
+# Node packages
+node_modules/
+frontend/node_modules/
+
+# React build output
+build/
+dist/
+frontend/build/
+frontend/dist/
+
+# IDE junk
+*.swp
+*.swo
+
+# Testing
+coverage/
+frontend/coverage/
+
+# Lint cache
+.eslintcache
+
+# Parcel / Vite / Next.js etc
+.cache/
+.parcel-cache/
+vite.config.ts.timestamp*
+.next/
+out/
+
+###############################################
+## COMMON FOR BOTH
+###############################################
+
+# Temp files
+*.tmp
+*.temp
+*~
+~$*
+*.bak
+
+# Output
+*.zip
+*.7z
+*.tar
+*.tgz
+
+# Local history
+.history/
+.vshistory/
+
+# Generated files
+Generated_Code/
