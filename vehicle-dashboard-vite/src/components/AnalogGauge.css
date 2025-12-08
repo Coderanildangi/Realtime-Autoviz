@@ -1,0 +1,45 @@
+.gauge-container {
+    width: 220px;
+    height: 220px;
+    position: relative;
+    overflow: hidden;
+    margin: 10px;
+    border: 1px solid #00FFFF30;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    background-color: #1C2B3A;
+}
+
+.gauge-needle {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 2px;
+    height: 50%;
+    background-color: #FF0000;
+    transform-origin: top center;
+    z-index: 10;
+    transition: transform 0.1s ease-out;
+}
+
+.gauge-label-area {
+    position: absolute;
+    bottom: 20px;
+    width: 100%;
+    text-align: center;
+}
+
+.gauge-value {
+    font-size: 2.5em;
+    color: #00FFFF;
+    font-weight: bold;
+    margin: 0;
+}
+.gauge-title {
+    font-size: 0.8em;
+    color: #77AABB;
+    text-transform: uppercase;
+    margin: 0;
+}
